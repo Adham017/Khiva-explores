@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="-apple-system, Segoe UI, Roboto, Noto Sans, Arial, DejaVu Sans, sans-serif">
+  <title>Drawing of our solution: a printed stand next to the monument, a phone camera scans its QR code, and the text appears in Uzbek, Russian and English without internet.</title>
+  <rect width="800" height="600" fill="#fbf7ef"/>
+  <path d="M0 470h800v130H0z" fill="#e2cfa5"/>
+
+  <!-- 1: stand next to minaret -->
+  <g transform="translate(30 90)">
+    <path d="M20 0h56l12 380H8z" fill="#1d8a93"/>
+    <path d="M20 0h56l2 30H18z" fill="#0a4d54"/>
+    <rect x="12" y="90" width="72" height="8" fill="#ecdcb9"/>
+    <rect x="10" y="190" width="76" height="8" fill="#ecdcb9"/>
+    <rect x="8" y="290" width="80" height="8" fill="#ecdcb9"/>
+    <g transform="translate(110 200)">
+      <rect width="120" height="96" rx="6" fill="#fff" stroke="#2b1d10" stroke-width="4"/>
+      <rect x="10" y="12" width="50" height="7" fill="#0f6b74"/>
+      <rect x="10" y="30" width="40" height="5" fill="#c9b48b"/><rect x="10" y="44" width="44" height="5" fill="#c9b48b"/><rect x="10" y="58" width="38" height="5" fill="#c9b48b"/>
+      <rect x="66" y="30" width="44" height="44" fill="#2b1d10"/>
+      <rect x="71" y="35" width="12" height="12" fill="#fff"/><rect x="93" y="35" width="12" height="12" fill="#fff"/><rect x="71" y="57" width="12" height="12" fill="#fff"/><rect x="92" y="58" width="8" height="8" fill="#fff"/>
+      <path d="M30 96l-10 84M90 96l10 84" stroke="#8a5a2b" stroke-width="7" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="150" y="530" text-anchor="middle" font-size="22" font-weight="800" fill="#2b1d10">1. Find the stand</text>
+
+  <path d="M290 300h40" stroke="#8a5a2b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M322 284l18 16-18 16" fill="none" stroke="#8a5a2b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 2: phone scanning -->
+  <g transform="translate(355 150)">
+    <rect width="120" height="230" rx="18" fill="#fff" stroke="#2b1d10" stroke-width="5"/>
+    <rect x="18" y="56" width="84" height="84" fill="none" stroke="#0f6b74" stroke-width="5" stroke-dasharray="14 8"/>
+    <rect x="32" y="70" width="22" height="22" fill="#2b1d10"/><rect x="66" y="70" width="22" height="22" fill="#2b1d10"/><rect x="32" y="104" width="22" height="22" fill="#2b1d10"/><rect x="68" y="106" width="14" height="14" fill="#2b1d10"/>
+    <text x="60" y="180" text-anchor="middle" font-size="14" font-weight="700" fill="#0f6b74">Camera</text>
+    <g transform="translate(36 194)">
+      <path d="M6 20h4v-6h-4zM14 20h4v-12h-4zM22 20h4v-18h-4z" fill="#c9b48b"/>
+      <path d="M2 0l28 24M30 0L2 24" stroke="#b3412f" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="415" y="530" text-anchor="middle" font-size="22" font-weight="800" fill="#2b1d10">2. Scan — no internet</text>
+
+  <path d="M505 300h40" stroke="#8a5a2b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M537 284l18 16-18 16" fill="none" stroke="#8a5a2b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 3: text in 3 languages -->
+  <g transform="translate(575 150)">
+    <rect width="190" height="230" rx="18" fill="#fff" stroke="#2b1d10" stroke-width="5"/>
+    <text x="20" y="58" font-size="20" font-weight="800" fill="#0f6b74">UZ</text>
+    <rect x="58" y="44" width="110" height="8" rx="3" fill="#c9b48b"/><rect x="58" y="58" width="80" height="8" rx="3" fill="#e2cfa5"/>
+    <text x="20" y="122" font-size="20" font-weight="800" fill="#0f6b74">RU</text>
+    <rect x="58" y="108" width="100" height="8" rx="3" fill="#c9b48b"/><rect x="58" y="122" width="90" height="8" rx="3" fill="#e2cfa5"/>
+    <text x="20" y="186" font-size="20" font-weight="800" fill="#0f6b74">EN</text>
+    <rect x="58" y="172" width="104" height="8" rx="3" fill="#c9b48b"/><rect x="58" y="186" width="70" height="8" rx="3" fill="#e2cfa5"/>
+  </g>
+  <text x="670" y="530" text-anchor="middle" font-size="22" font-weight="800" fill="#2b1d10">3. Read the text</text>
+
+  <text x="400" y="60" text-anchor="middle" font-size="30" font-weight="800" fill="#0f6b74">The text is inside the QR code</text>
+  <text x="400" y="96" text-anchor="middle" font-size="20" fill="#5c4a36">No website, no app, no internet needed</text>
+</svg>

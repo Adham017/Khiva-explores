@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="-apple-system, Segoe UI, Roboto, Noto Sans, Arial, DejaVu Sans, sans-serif">
+  <title>Drawing of a lost tourist in Ichan Kala: the phone has no signal and the tourist asks what the building is.</title>
+  <rect width="800" height="600" fill="#f6ecd6"/>
+  <!-- background: city wall and minaret -->
+  <path d="M0 430h800v170H0z" fill="#e2cfa5"/>
+  <path d="M0 330h800v100H0z" fill="#d7bf8f"/>
+  <path d="M0 330v-20h40v20h30v-20h40v20h30v-20h40v20h30v-20h40v20h30v-20h40v20h30v-20h40v20h30v-20h40v20h30v-20h40v20h30v-20h40v20h30v-20h40v20h30v-20h40v20" fill="#d7bf8f"/>
+  <g transform="translate(560 70)">
+    <path d="M30 0h70l14 262H16z" fill="#1d8a93"/>
+    <path d="M30 0h70l2 34H28z" fill="#0a4d54"/>
+    <rect x="22" y="70" width="86" height="9" fill="#ecdcb9"/>
+    <rect x="20" y="130" width="90" height="9" fill="#ecdcb9"/>
+    <rect x="18" y="195" width="94" height="9" fill="#ecdcb9"/>
+  </g>
+
+  <!-- tourist -->
+  <g transform="translate(250 150)" stroke="#2b1d10" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- backpack -->
+    <rect x="18" y="110" width="60" height="110" rx="16" fill="#b3412f"/>
+    <!-- body -->
+    <path d="M50 100h90l14 150H38z" fill="#0f6b74"/>
+    <!-- legs -->
+    <path d="M70 250l-10 150M120 250l12 150" fill="none" stroke-width="14"/>
+    <path d="M45 402h30M120 402h34" stroke-width="10"/>
+    <!-- head -->
+    <circle cx="95" cy="60" r="40" fill="#f1c9a0"/>
+    <path d="M55 52c0-30 20-42 40-42s40 12 40 42" fill="#8a5a2b"/>
+    <path d="M45 50h100" stroke-width="7"/>
+    <circle cx="82" cy="66" r="3" fill="#2b1d10"/><circle cx="110" cy="66" r="3" fill="#2b1d10"/>
+    <path d="M84 88q11-7 22 0" fill="none"/>
+    <!-- arm with phone -->
+    <path d="M140 120l50 40 20-30" fill="none" stroke-width="12"/>
+    <rect x="196" y="78" width="40" height="66" rx="7" fill="#fff"/>
+    <!-- other arm scratching head -->
+    <path d="M52 118l-30 -40 30 -50" fill="none" stroke-width="12"/>
+  </g>
+  <!-- phone screen: no signal -->
+  <g transform="translate(452 234)">
+    <path d="M6 40h4v-6h-4zM14 40h4v-12h-4zM22 40h4v-18h-4z" fill="#c9b48b"/>
+    <path d="M4 20l24 24M28 20L4 44" stroke="#b3412f" stroke-width="4" stroke-linecap="round"/>
+    <text x="16" y="62" text-anchor="middle" font-size="10" font-weight="700" fill="#b3412f">No signal</text>
+  </g>
+
+  <!-- question marks -->
+  <text x="190" y="140" font-size="64" font-weight="800" fill="#b3412f">?</text>
+  <text x="400" y="120" font-size="48" font-weight="800" fill="#b3412f">?</text>
+
+  <!-- speech bubble -->
+  <g transform="translate(40 30)">
+    <rect width="330" height="80" rx="18" fill="#fff" stroke="#2b1d10" stroke-width="4"/>
+    <path d="M230 78l30 40 0-40z" fill="#fff" stroke="#2b1d10" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="232" y="70" width="26" height="10" fill="#fff"/>
+    <text x="165" y="35" text-anchor="middle" font-size="22" font-weight="700" fill="#2b1d10">What is this building?</text>
+    <text x="165" y="63" text-anchor="middle" font-size="18" fill="#5c4a36">No sign in my language…</text>
+  </g>
+</svg>
