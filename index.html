@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ichan Kala Guide — No Internet Needed</title>
+  <meta name="description" content="Offline guide to the monuments of Ichan Kala, Khiva, in Uzbek, Russian and English. School project — Problem 1: Lost in Ichan Kala.">
+  <meta name="theme-color" content="#0f6b74">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Ichan Kala Guide, go to top">
+        <img src="icons/icon.svg" alt="" width="36" height="36">
+        <span>Ichan Kala Guide</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#problem">Problem</a></li>
+          <li><a href="#solution">Solution</a></li>
+          <li><a href="#monuments">Monuments</a></li>
+          <li><a href="#map">Map</a></li>
+          <li><a href="#survey">Survey</a></li>
+          <li><a href="#design-steps">Design steps</a></li>
+          <li><a href="#team">Team</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. HOME -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="hero-kicker">Khiva · Uzbekistan</p>
+        <h1 id="hero-title">Ichan Kala Guide — <span class="nowrap">No Internet Needed</span></h1>
+        <p class="hero-sub">Short monument texts in Uzbek, Russian and English — on printed stands, in QR codes that work without internet, and on this site.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#monuments">Explore monuments</a>
+          <a class="btn btn-light" href="#map">Download offline map</a>
+          <a class="btn btn-outline-light" href="#survey">Take our survey</a>
+        </div>
+        <p class="hero-langs" aria-label="Available languages">
+          <span lang="uz">Oʻzbekcha</span> · <span lang="ru">Русский</span> · <span lang="en">English</span>
+        </p>
+        <button id="install-btn" class="btn btn-small btn-outline-light" type="button" hidden>Install on this phone</button>
+      </div>
+    </section>
+
+    <section class="section section-alt home-intro" aria-labelledby="intro-title">
+      <div class="container intro-grid">
+        <div>
+          <p class="section-kicker">Team <span data-config="teamName">TEAM_NAME</span></p>
+          <h2 id="intro-title">Our problem in one sentence</h2>
+          <p class="big-quote" data-config="problemSentence"></p>
+        </div>
+        <figure class="photo-figure" data-photo="poster">
+          <figcaption>Our poster</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. THE PROBLEM -->
+    <section id="problem" class="section" aria-labelledby="problem-title">
+      <div class="container">
+        <p class="section-kicker">Problem 1</p>
+        <h2 id="problem-title">The problem: lost in Ichan Kala</h2>
+        <p class="lead">Ichan Kala is full of famous monuments, but many tourists walk past them without knowing what they are.</p>
+        <div class="grid grid-3">
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3"/><path d="M8 24h32M24 4c6 6 6 34 0 40M24 4c-6 6-6 34 0 40" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+            </div>
+            <h3>Not in their language</h3>
+            <p>Information about the monuments is hard to find, and often not in the visitor's own language.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48"><rect x="14" y="4" width="20" height="40" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M6 6l36 36" stroke="currentColor" stroke-width="3"/></svg>
+            </div>
+            <h3>No mobile internet</h3>
+            <p>Many visitors have no mobile internet inside the old city, so online guides and maps do not open.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48"><circle cx="16" cy="16" r="6" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="34" cy="18" r="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M4 42c0-8 5-14 12-14s12 6 12 14M26 42c0-6 3-11 8-11s9 5 9 11" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+            </div>
+            <h3>Who it hurts</h3>
+            <ul class="plain-list">
+              <li><strong>Tourists</strong> — miss the stories behind the places.</li>
+              <li><strong>Guides</strong> — answer the same basic questions again and again.</li>
+              <li><strong>Small shops</strong> — lose visitors who feel lost and leave early.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="person-grid">
+          <figure class="photo-figure" data-photo="personDrawing">
+            <figcaption>The person we drew</figcaption>
+          </figure>
+          <div class="hmw-box">
+            <p class="hmw-label">Our question</p>
+            <p class="hmw-text" data-config="howMightWe"></p>
+          </div>
+        </div>
+
+        <h3 class="subheading">Our 2 best numbers</h3>
+        <div class="grid grid-2" id="best-numbers"></div>
+
+        <h3 class="subheading" id="chart-title">Our chart</h3>
+        <figure class="chart-figure" aria-labelledby="chart-title">
+          <p class="chart-question" id="chart-question"></p>
+          <div id="chart" class="bar-chart"></div>
+          <figcaption class="note" id="chart-note"></figcaption>
+        </figure>
+
+        <h3 class="subheading">Our survey results</h3>
+        <div class="grid grid-3 stats">
+          <div class="stat-card">
+            <p class="stat-label">Average search time</p>
+            <p class="stat-value"><span data-config="averageSearchTime">__</span> min</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">Most needed languages</p>
+            <p class="stat-value"><span data-config="mostNeededLanguages">__</span></p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">People who answered</p>
+            <p class="stat-value"><span data-config="respondents">__</span></p>
+          </div>
+        </div>
+        <p class="note" id="survey-note">Results will be added after our survey is finished.</p>
+        <p><a class="btn btn-ghost survey-form-link" href="#survey">Our survey form (Google Form)</a></p>
+      </div>
+    </section>
+
+    <!-- 3. OUR SOLUTION -->
+    <section id="solution" class="section section-alt" aria-labelledby="solution-title">
+      <div class="container">
+        <p class="section-kicker">Our solution</p>
+        <h2 id="solution-title">Info stands with text QR codes</h2>
+        <p class="lead">Next to each monument we place a small printed stand. It has a short text in Uzbek, Russian and English, a simple map, and a QR code. The QR code contains <strong>the text itself</strong>, not a website link — so any phone camera can read it with no internet.</p>
+
+        <ol class="steps">
+          <li class="step">
+            <div class="step-art" aria-hidden="true">
+              <svg viewBox="0 0 120 100" width="120" height="100">
+                <rect x="30" y="10" width="60" height="50" rx="4" fill="#fff" stroke="#3b2a1a" stroke-width="3"/>
+                <rect x="38" y="18" width="26" height="4" fill="#0f6b74"/><rect x="38" y="27" width="20" height="3" fill="#b9a27c"/><rect x="38" y="34" width="22" height="3" fill="#b9a27c"/>
+                <rect x="66" y="18" width="16" height="16" fill="#3b2a1a"/><rect x="69" y="21" width="4" height="4" fill="#fff"/><rect x="75" y="27" width="4" height="4" fill="#fff"/>
+                <path d="M44 60l-8 34M76 60l8 34M40 80h40" stroke="#8a5a2b" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3><span class="step-num">1</span> Find the stand</h3>
+            <p>Look for the small stand next to the monument. Its number matches our map.</p>
+          </li>
+          <li class="step">
+            <div class="step-art" aria-hidden="true">
+              <svg viewBox="0 0 120 100" width="120" height="100">
+                <rect x="38" y="6" width="44" height="88" rx="8" fill="#fff" stroke="#3b2a1a" stroke-width="3"/>
+                <rect x="46" y="24" width="28" height="28" fill="none" stroke="#0f6b74" stroke-width="3" stroke-dasharray="6 4"/>
+                <rect x="51" y="29" width="7" height="7" fill="#3b2a1a"/><rect x="62" y="29" width="7" height="7" fill="#3b2a1a"/><rect x="51" y="40" width="7" height="7" fill="#3b2a1a"/><rect x="63" y="41" width="4" height="4" fill="#3b2a1a"/>
+                <path d="M20 30l8 6M20 46l8-2" stroke="#b9a27c" stroke-width="3" stroke-linecap="round"/>
+                <path d="M92 20l12 12M104 20L92 32" stroke="#b3412f" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3><span class="step-num">2</span> Scan the QR code</h3>
+            <p>Open your normal phone camera and point it at the QR code. No internet and no app needed.</p>
+          </li>
+          <li class="step">
+            <div class="step-art" aria-hidden="true">
+              <svg viewBox="0 0 120 100" width="120" height="100">
+                <rect x="14" y="10" width="92" height="76" rx="8" fill="#fff" stroke="#3b2a1a" stroke-width="3"/>
+                <text x="24" y="32" font-size="13" font-weight="700" fill="#0f6b74" font-family="sans-serif">UZ</text>
+                <rect x="48" y="23" width="48" height="4" fill="#b9a27c"/>
+                <text x="24" y="54" font-size="13" font-weight="700" fill="#0f6b74" font-family="sans-serif">RU</text>
+                <rect x="48" y="45" width="40" height="4" fill="#b9a27c"/>
+                <text x="24" y="76" font-size="13" font-weight="700" fill="#0f6b74" font-family="sans-serif">EN</text>
+                <rect x="48" y="67" width="44" height="4" fill="#b9a27c"/>
+              </svg>
+            </div>
+            <h3><span class="step-num">3</span> Read in your language</h3>
+            <p>The text appears on your screen in Uzbek, Russian and English.</p>
+          </li>
+        </ol>
+
+        <div class="solution-extra">
+          <figure class="photo-figure" data-photo="solutionDrawing">
+            <figcaption>Our drawing of the solution</figcaption>
+          </figure>
+          <div class="twist-box">
+            <p class="hmw-label">Our twist</p>
+            <p data-config="solution.twist"></p>
+          </div>
+        </div>
+        <div class="grid grid-3 blr">
+          <div class="blr-card blr-benefit"><h3>1 benefit</h3><p data-config="solution.benefit"></p></div>
+          <div class="blr-card blr-limit"><h3>1 limit</h3><p data-config="solution.limit"></p></div>
+          <div class="blr-card blr-risk"><h3>1 risk</h3><p data-config="solution.risk"></p></div>
+        </div>
+
+        <div class="not-box">
+          <h3>What our solution does <em>not</em> need</h3>
+          <ul class="check-list">
+            <li><strong>No mobile internet or Wi-Fi</strong> — the text is inside the QR code.</li>
+            <li><strong>No paid app to install</strong> — the normal phone camera is enough.</li>
+            <li><strong>Nothing fixed into the monument walls</strong> — the stands are free-standing.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. MONUMENTS -->
+    <section id="monuments" class="section" aria-labelledby="monuments-title">
+      <div class="container">
+        <p class="section-kicker">8 places</p>
+        <h2 id="monuments-title">Monuments</h2>
+        <p class="lead">Choose a language on each card. Open a card to see its QR code and print its stand.</p>
+        <div id="monument-grid" class="card-grid">
+          <p class="note">Loading monuments…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MAP -->
+    <section id="map" class="section section-alt" aria-labelledby="map-title">
+      <div class="container">
+        <p class="section-kicker">Take it with you</p>
+        <h2 id="map-title">Map of Ichan Kala</h2>
+        <p class="lead">Save or print this map before your trip — for example on hotel Wi-Fi. Numbers match the stands.</p>
+        <div class="map-layout">
+          <figure class="map-figure" id="map-figure">
+            <div id="map-svg-holder" class="map-svg-holder"></div>
+            <figcaption>Schematic map, not to scale.</figcaption>
+          </figure>
+          <div class="map-side">
+            <h3>Legend</h3>
+            <ol id="map-legend" class="legend"></ol>
+            <ul class="legend legend-symbols">
+              <li><span class="sym sym-gate" aria-hidden="true"></span> City gate (darvoza)</li>
+              <li><span class="sym sym-wall" aria-hidden="true"></span> City wall</li>
+              <li><span class="sym sym-street" aria-hidden="true"></span> Main street</li>
+            </ul>
+            <button class="btn btn-primary" type="button" id="print-map-btn">Print / Save map as PDF</button>
+            <p class="note">Tip: in the print window choose “Save as PDF” to keep the map on your phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SURVEY -->
+    <section id="survey" class="section" aria-labelledby="survey-title">
+      <div class="container narrow center">
+        <p class="section-kicker">Help us</p>
+        <h2 id="survey-title">Take our survey</h2>
+        <p class="lead">Have you visited Ichan Kala, or do you live in Khiva? Tell us how easy it was to find information about the monuments. It takes about 2 minutes.</p>
+        <a id="survey-link" class="btn btn-primary btn-large" href="#" target="_blank" rel="noopener noreferrer">Open the survey (Google Form)</a>
+        <p class="note" id="survey-link-note">The survey opens in a new tab and needs an internet connection.</p>
+      </div>
+    </section>
+
+    <!-- 7. DESIGN STEPS -->
+    <section id="design-steps" class="section section-alt" aria-labelledby="design-title">
+      <div class="container">
+        <p class="section-kicker">How we worked</p>
+        <h2 id="design-title">Design steps</h2>
+        <p class="lead">Photos of all 5 steps of our project.</p>
+        <ol id="design-list" class="design-list"></ol>
+      </div>
+    </section>
+
+    <!-- 8. TEAM -->
+    <section id="team" class="section" aria-labelledby="team-title">
+      <div class="container">
+        <p class="section-kicker">Who we are</p>
+        <h2 id="team-title">Our team</h2>
+        <dl class="team-facts">
+          <div><dt>Team</dt><dd data-config="teamName">TEAM_NAME</dd></div>
+          <div><dt>Group</dt><dd data-config="group">GROUP</dd></div>
+          <div><dt>Problem</dt><dd><span data-config="problemNumber">1</span> — Lost in Ichan Kala</dd></div>
+        </dl>
+        <ul id="team-list" class="team-list"></ul>
+        <div class="ai-box">
+          <h3>About AI</h3>
+          <p id="ai-sentence"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>School project — Problem 1: Lost in Ichan Kala · <span data-config="year">2026</span></p>
+      <p class="offline-status" id="offline-status" aria-live="polite"></p>
+    </div>
+  </footer>
+
+  <!-- Monument detail view -->
+  <dialog id="monument-dialog" class="monument-dialog" aria-labelledby="dlg-title">
+    <div class="dlg-inner">
+      <button type="button" class="dlg-close" id="dlg-close" aria-label="Close">×</button>
+      <div class="dlg-head">
+        <span class="map-badge" id="dlg-number" aria-hidden="true">1</span>
+        <div>
+          <h2 id="dlg-title">Monument</h2>
+          <ul class="name-list" id="dlg-names"></ul>
+        </div>
+      </div>
+      <div class="lang-tabs" role="tablist" aria-label="Text language" id="dlg-tabs"></div>
+      <div id="dlg-panel" role="tabpanel" class="dlg-panel">
+        <p id="dlg-text" class="dlg-text"></p>
+        <p id="dlg-built" class="meta"></p>
+        <p class="meta" id="dlg-mapnum"></p>
+      </div>
+      <div class="dlg-qr">
+        <div id="dlg-qr" class="qr-box" role="img"></div>
+        <div class="qr-info">
+          <h3>Offline QR code</h3>
+          <p>This QR code contains the plain text — no website link. Any phone camera can read it without internet.</p>
+          <div class="qr-lang" id="qr-lang" role="group" aria-label="Language inside the QR code">
+            <button type="button" data-qr-lang="" aria-pressed="true">All 3</button>
+            <button type="button" data-qr-lang="uz" aria-pressed="false" lang="uz">Oʻzbekcha</button>
+            <button type="button" data-qr-lang="ru" aria-pressed="false" lang="ru">Русский</button>
+            <button type="button" data-qr-lang="en" aria-pressed="false">English</button>
+          </div>
+          <p class="note">Hard to scan? Choose one language — the code gets simpler. Or open it full screen.</p>
+          <button type="button" class="btn btn-small btn-ghost" id="qr-fullscreen">Show QR full screen</button>
+          <p class="meta" id="dlg-qr-meta"></p>
+          <details>
+            <summary>Show the text inside the QR code</summary>
+            <pre id="dlg-qr-text" class="qr-text"></pre>
+          </details>
+        </div>
+      </div>
+      <div class="dlg-actions">
+        <button type="button" class="btn btn-primary" id="dlg-print">Print stand (A4)</button>
+        <button type="button" class="btn btn-ghost" id="dlg-show-map">Show on map</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Full-screen QR (for scanning from this screen with another phone) -->
+  <dialog id="qr-zoom" class="qr-zoom" aria-label="QR code, full screen">
+    <div id="qr-zoom-box" class="qr-zoom-box"></div>
+    <p class="qr-zoom-hint">Hold the other phone's camera 20–30 cm away. Tap to close.</p>
+    <button type="button" class="btn btn-primary" id="qr-zoom-close">Close</button>
+  </dialog>
+
+  <!-- Print-only area (filled by JavaScript before printing a stand) -->
+  <div id="print-stand" class="print-stand" aria-hidden="true"></div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <noscript><p class="noscript">Please turn on JavaScript to see the monuments, map and QR codes.</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/vendor/qrcode.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
